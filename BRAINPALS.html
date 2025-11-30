@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovation Hub | BrainPals Code Academy</title>
+
+    <!-- Bootstrap -->
+
+	<link rel="stylesheet" type="text/css" href="bootstrap4\css\bootstrap.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        body {
+            background: #f4f7fb;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        header {
+            background: linear-gradient(135deg, #4b79ff, #6ed6ff);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .feature-card {
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #111;
+            color: #eee;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="fw-bold">Innovation Hub 2025</h1>
+    <p class="lead">Powered by BrainPals Code Academy Kids & Teens Tech WebFest</p>
+</header>
+
+<div class="container my-5">
+
+    <!-- Features Section -->
+    <h2 class="text-center mb-4 fw-bold">Future-Ready Innovation Projects</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card feature-card p-3 shadow-sm">
+                <h4>AI Learning Buddy</h4>
+                <p>An intelligent friend that helps kids and teens learn faster and smarter.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-3 shadow-sm">
+                <h4>Eco-Tech Drone</h4>
+                <p>A flying drone that scans the environment and detects pollution in real time.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-3 shadow-sm">
+                <h4>Smart Health Band</h4>
+                <p>A wearable device that predicts sickness before symptoms even appear.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Simple Form (JS Only) -->
+    <hr class="my-5">
+
+    <h2 class="text-center mb-3 fw-bold">Share Your Innovation Idea</h2>
+
+    <div id="msg" class="alert alert-success text-center d-none">Your idea has been submitted! 🚀</div>
+
+    <form id="ideaForm" class="p-4 shadow-sm bg-white rounded">
+        <input type="text" id="name" class="form-control mb-3" placeholder="Your Name" required>
+        <input type="email" id="email" class="form-control mb-3" placeholder="Email Address" required>
+        <textarea id="idea" class="form-control mb-3" rows="4" placeholder="Describe your innovative idea..." required></textarea>
+        <button class="btn btn-primary w-100">Submit Idea</button>
+    </form>
+
+</div>
+
+<footer>
+    <p>BrainPals Code Academy © 2025 | Kids & Teens Tech WebFest</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    // Interactive Feature Cards
+    document.querySelectorAll(".feature-card").forEach(card => {
+        card.addEventListener("click", () => {
+            alert("Innovation starts with a single idea! 🚀");
+        });
+    });
+
+    // Simple Form Handler (No Backend)
+    document.getElementById("ideaForm").addEventListener("submit", function(e){
+        e.preventDefault();
+
+        document.getElementById("msg").classList.remove("d-none");
+        this.reset();
+    });
+</script>
+
+</body>
+</html>

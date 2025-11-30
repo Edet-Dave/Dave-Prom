@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renaissance Dictionary</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f7f8fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #949494ff;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    #search-box {
+      display: block;
+      margin: 2rem auto;
+      width: 80%;
+      max-width: 400px;
+      padding: 0.8rem;
+      font-size: 1.1rem;
+      border: 2px solid #949494ff;
+      border-radius: 6px;
+    }
+
+    #result {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .word {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #4a90e2;
+    }
+
+    .definition {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>Renaissance Dictionary</header>
+  <input type="text" id="search-box" placeholder="Type a word...">
+  <div id="result"></div><a href="www.memo-book.net">Not Working?</a>
+ 
+  <script>
+   
+    const dictionary = {
+      "apple": "A round fruit with red, yellow, or green skin and firm white flesh.",
+      "banana": "A long curved fruit that grows in clusters and has soft pulpy flesh and yellow skin when ripe.",
+      "cat": "A small domesticated carnivorous mammal with soft fur, a short snout, and retractile claws.",
+      "dog": "A domesticated carnivorous mammal that typically has a long snout and an acute sense of smell.",
+      "education": "The process of receiving or giving systematic instruction, especially at a school or university.",
+      "philosophy": "The study of the fundamental nature of knowledge, reality, and existence.",
+      "science": "The intellectual and practical activity encompassing the systematic study of the structure and behavior of the physical and natural world through observation and experiment."
+    };
+
+    const searchBox = document.getElementById("search-box");
+    const resultDiv = document.getElementById("result");
+
+    searchBox.addEventListener("input", () => {
+      const word = searchBox.value.trim().toLowerCase();
+      if (word && dictionary[word]) {
+        resultDiv.innerHTML = `
+          <div class="word">${word}</div>
+          <div class="definition">${dictionary[word]}</div>
+        `;
+      } else if (word) {
+        resultDiv.innerHTML = `<p>No definition found for "<b>${word}</b>".</p>`;
+      } else {
+        resultDiv.innerHTML = "";
+      }
+    });
+
+
+
+  //   fetch('dictionary.json')
+  // .then(res => res.json())
+  // .then(data => {
+  //   window.dictionary = data;
+  // });
+
+  </script>
+ <footer>© 2025 Renaissance Dictionary</footer>
+
+</body>
+</html>
+

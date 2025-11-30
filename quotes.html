@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1000 Inspiring Quotes</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #949494ff;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .quote {
+      background: white;
+      border-left: 5px solid #949494ff;
+      padding: 1rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 6px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .quote:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .text {
+      font-style: italic;
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .author {
+      text-align: right;
+      font-weight: bold;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>1000+ Inspiring Quotes By Wise Men</header>
+
+  <main id="quote-container">
+  </main>
+
+ 
+
+  <script>
+    const quotes = [
+      "The best way to get started is to quit talking and begin doing. – Walt Disney",
+      "Don’t let yesterday take up too much of today. – Will Rogers",
+      "It’s not whether you get knocked down, it’s whether you get up. – Vince Lombardi",
+      "If you are working on something exciting, it will keep you motivated. – Steve Jobs",
+      "The future belongs to those who believe in the beauty of their dreams. – Eleanor Roosevelt",
+      "Success is not final, failure is not fatal: It is the courage to continue that counts. – Winston Churchill",
+      "Believe you can and you're halfway there. – Theodore Roosevelt",
+      "In the middle of every difficulty lies opportunity. – Albert Einstein",
+      "Happiness is not something ready made. It comes from your own actions. – Dalai Lama",
+      "You miss 100% of the shots you don’t take. – Wayne Gretzky"
+    ];
+
+    const container = document.getElementById("quote-container");
+
+    for (let i = 0; i < 1000; i++) {
+      const q = quotes[i % quotes.length].split(" – ");
+      const div = document.createElement("div");
+      div.className = "quote";
+      div.innerHTML = `
+        <div class="text">"${q[0]}"</div>
+        <div class="author">- ${q[1]}</div>
+      `;
+      container.appendChild(div);
+    }
+  </script>
+   <footer>© 2025 Renaissance Quote Collection</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+body{
+    background-color: aliceblue;
+}
+
+.container{
+    background-color: lightgoldenrodyellow;
+    justify-content: center;
+    margin: auto;
+    height: 720px;
+    width: 450px;
+    border-radius: 20px;
+    padding-bottom: 50px;
+
+} 
+
+input{
+    border-radius: 20px;
+    align-content: center;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+h2{
+    align-content: center;
+    padding-left: 20px;
+}
+
+button{
+    color:black;
+    background-color: palegreen;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+p{
+    background-color: gainsboro;
+    border-radius: 5px;
+    justify-content: center;
+    padding-left: 150px;
+
+}
+svg{
+ margin: auto;
+ /* width: 3px; */
+ justify-content: space-between;  
+ /* display: flex; */
+ width: 32px;
+}
+
+.mini-container{
+    justify-content: center;
+    margin: auto;
+    
+   
+}
+
+.dull{
+    background-color:gainsboro;
+}
+.it{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    display: block;
+}

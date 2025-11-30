@@ -1,0 +1,13 @@
+{
+    "name": "Renaissance",
+    "short_name": "Renaissance",
+    "start_url":"/index.html",
+    "display": "standalone",
+    "background_color":"#ffffff",
+    "theme_color": "#ff9f1c",
+    "icons":[
+        {"src": "icon-192.png","sizes": "192×192","type":"image/png"},
+         {"src": "icon-512.png","sizes": "512×512","type":"image/png"}
+        
+    ]
+}

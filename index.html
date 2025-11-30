@@ -1,0 +1,120 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renaissance-learn-unlearn-relearn</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" type="text/css" href="bootstrap5/css/bootstrap.min.css">
+	   <!-- <link rel="stylesheet" type="text/css" href="bootstrap4/css/bootstrap.min.css"> -->
+    <link rel="stylesheet" type="text/css" href="font-awesome/css/font-awesome.min.css">
+</head>
+<body>
+    <div id="app" class="app-root">
+        <div id="onboarding" class="view">
+            <div class="center-card">
+                <div class="logo">🔆</div>
+                <h1>Renaissance-learn-unlearn-relearn</h1>
+                <p class="lead">Revive your learning. Pick your class and subjects.</p>
+                <label>
+                    Class
+                <select id ="classSelect">
+                    <option value="SS1">SS1</option>
+                    <option value="SS2">SS2</option>
+                    <option value="SS3">SS3</option>
+                </select>
+                </label>
+                <label>
+                    Subjects (choose at least 3)
+                    <select id="subjectSelect" multiple>
+                        <option value="Maths">Maths</option>
+                        <option value="English">English</option>
+                        <option value="Physics">Physics</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Biology">Biology</option>
+                         <option value="Economics">Economics</option>
+                          <option value="Accounting">Accounting</option>
+                         <option value="Government">Government</option>
+                        <!-- <option value="Citizenship and heritage studies">Citizenship and heritage studies</option>
+                        <option value="Livestock Farming"></option>
+                        
+                        <option value="Literature in English">Literature in English</option>
+                        <option value="Christian Religious studies">Christian Religious studies</option>  -->
+                    </select>
+                </label>
+                <button id="startBtn" class="btn primary">
+                    Start Renaissance
+                </button>
+            </div>
+        </div>
+        <div id="main" class="view hidden">
+            <nav class="topbar">
+                <div class="brand">
+                    <div class="icon">🔥</div>
+                    <div class="title">
+                        Renaissance
+                    </div>
+
+                </div>
+                <button id="drawerBtn" class="icon-btn">➖</button>
+            </nav>
+            <main class="content">
+                <section id="home" class="screen">
+                    <div class="split"><div class="panel continue"><h3>Continue Learning</h3><div id="continue Card" class="card">No Recent Lesson</div></div>
+                <div class="panel quest">
+                    <h3>Daily Quest</h3><div id="dailyQuest" class="card">Loading quest...</div>
+                </div></div>
+                <div class="quick-actions">
+<button class="btn" id="learnBtn">Learn</button><button class="btn" id="practice">Practice</button><button class="btn" id="gamifyBtn">Quests</button>
+                </div>
+                <div id="progressPreview" class="card small">Progress: <span id="progressText">0%</span></div>
+                </section>
+                <section id="learn" class="screen hidden">
+                    <h2>Subjects</h2>
+                    <div id="subjectsList" class="list"></div>
+
+                </section>
+                <section id="topics" class="screen hidden"><button class="btn link" id="backToSubjects">IJ Back</button><h2 id="topicsTitle">Topics</h2>
+                <div id="topicsList" class="list"></div></section>
+                <section id="lesson" class="screen hidden"><button class="btn link" id="backToTopics">IJ Back</button>
+                <h2 id="lessonTitle"></h2><div id="lessonContent" class="card"></div><div class="lesson-actions"><button id="bookmarkBtn" class="btn">Bookmark</button><button id="takeQuizBtn" class="btn primary">Take Quiz</button></div></section>
+                <section id="practice" class="screen hidden"><h2>Practice</h2><div id="quizArea" class="card">Choose a topic to start a quiz.</div></section>
+                <section id="gamification" class="screen hidden"><h2>Quests and Coins</h2>
+                <div id="coins">Coins: <span id="coinCount">0</span></div><div id="questsList" class="list"></div></section>
+            </main>
+            <footer class="bottom-nav">
+                <button class="nav-btn" data-screen="home">
+                    Home
+                </button>
+                <button class="nav-btn" data-screen="learn">
+                    Learn
+                </button>
+                <button class="nav-btn" data-screen="practice">
+                    Practice
+                </button>
+                <button class="nav-btn" data-screen="gamification">
+                    Quests
+                </button>
+                <button class="nav-btn" data-screen="profile">
+                    Profile
+                </button>
+            </footer>
+            <aside id="drawer" class="drawer hidden">
+                <button id="closeDrawer" class="btn link">Close ❌</button>
+                <ul>
+                    <li><a href="#" id="downloadsLink">Downloads</a></li>
+                    <li><a href="#" id="leaderboardsLink">Leaderboards</a></li>
+                    <li><a href="#" id="settingsLink">Settings</a></li>
+                    <li><a href="#" id="helpLink">Help</a></li>
+                    <li><a href="model.html" id="model">Other</a></li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+    <script src="app.js"></script>
+	<script src="Jquery/jquery.min.js"></script>
+	<script src="bootstrap/js/bootstrap.bundle.js"></script>
+	<script src="bootstrap/js/bootstrap.min.js"></script>
+</body>
+</html>

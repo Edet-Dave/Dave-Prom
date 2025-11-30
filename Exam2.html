@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>number 2</title>
+    
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        input{
+            width: 20%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        select {
+            width: 20%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: chocolate;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: coral;
+        }
+    </style>
+</head>
+<body>
+    <input id="num 1" type="number" placeholder="1st number">
+    <input id="num 2" type="number" placeholder="2nd number">
+    <select id="operation">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="/">/</option>
+        <option value="*">*</option>
+    </select>
+    <input id="result" type="number" readonly>
+    <button onclick="calculate()">Calculate</button>    
+    
+    <script>
+        function calculate()  {
+            const num1 =
+        parseFloat(document.getElementById("num1").value);
+            const num2 =
+        parseFloat(document.getElementById("num2").value);    
+            const operation =
+        document.getElementById("operation").value;
+        let result;
+         
+        
+        switch (operation) {
+            case "+":
+                result = num1 + num2;
+                break;
+            case "-":
+                result = num1 - num2;
+                break;
+             case "/":
+                result = num1 / num2;
+                break;
+             case "*":
+                result = num1 * num2;
+                break;
+            default:
+                result = "Invalid"
+        }
+
+        document.getElementById("result").value = result;
+    }
+    </script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
